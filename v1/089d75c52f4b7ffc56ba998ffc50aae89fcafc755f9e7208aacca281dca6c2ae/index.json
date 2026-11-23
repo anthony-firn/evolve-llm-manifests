@@ -1,0 +1,16 @@
+{
+ "format": "evolve-llm-chunks/1",
+ "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+ "size": 1107409952,
+ "chunk": 262144,
+ "page_chunks": 4096,
+ "pages": [
+  "0c31b55a4df0c3eca191123dd017ccea0f7a1755b8417f9e015870e16b4b1827",
+  "c69548b4a5f6842b3da10efd63e09a67c7d4363ac9b8dd429ce57db25a1e7027"
+ ],
+ "source": {
+  "repo": "Qwen/Qwen3-VL-2B-Instruct-GGUF",
+  "file": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+  "revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503"
+ }
+}

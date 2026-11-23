@@ -1,0 +1,17 @@
+{
+ "format": "evolve-llm-chunks/1",
+ "sha256": "ddd52e18200baab281c5c46f70d544ce4d4fe4846eab1608f2fff48a64554212",
+ "size": 2497281152,
+ "chunk": 262144,
+ "page_chunks": 4096,
+ "pages": [
+  "c16fbfb38dca7a3e0cb043db373cf9b810864f6a7d5f8e4b39b299dda395fd7e",
+  "b8c28769f296e1c5c7fc30d30d40059c749b580af022d54824d7e56b1d1cce5a",
+  "f3187384f0e2d4967c48383580040bf2631b213644b0540358f376bae0596ba3"
+ ],
+ "source": {
+  "repo": "unsloth/Qwen3-4B-Thinking-2507-GGUF",
+  "file": "Qwen3-4B-Thinking-2507-Q4_K_M.gguf",
+  "revision": "f40adb104d4d44aee52f398b60597c5866a973a3"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "format": "evolve-llm-chunks/1",
+ "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+ "size": 2740937888,
+ "chunk": 262144,
+ "page_chunks": 4096,
+ "pages": [
+  "daf15c5772d7349d5741e0f1acbd8bdbcbc30cd1c866d24c1c0a57c2c05c3ac3",
+  "7db80ec573f679bbebcc03f28876c72f45c72df2b14b04f7fd905f381b54831f",
+  "d5e5024bc525bfb0b510129e59aa92fe18cae251d4e38a73746c6eac5e5b4b86"
+ ],
+ "source": {
+  "repo": "unsloth/Qwen3.5-4B-GGUF",
+  "file": "Qwen3.5-4B-Q4_K_M.gguf",
+  "revision": "e87f176479d0855a907a41277aca2f8ee7a09523"
+ }
+}

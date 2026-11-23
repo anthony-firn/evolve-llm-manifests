@@ -1,0 +1,15 @@
+{
+ "format": "evolve-llm-chunks/1",
+ "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+ "size": 532517120,
+ "chunk": 262144,
+ "page_chunks": 4096,
+ "pages": [
+  "3498761e721ab0514c4f208c6b69e392a8f01de7af7828a7e836b99393de32c1"
+ ],
+ "source": {
+  "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+  "file": "Qwen3.5-0.8B-Q4_K_M.gguf",
+  "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0"
+ }
+}
